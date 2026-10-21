@@ -1,0 +1,679 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		65A38A6E3088E49100E0B37B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65A38A6D3088E49100E0B37B /* WidgetKit.framework */; };
+		65A38A703088E49100E0B37B /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65A38A6F3088E49100E0B37B /* SwiftUI.framework */; };
+		65A38A7B3088E49300E0B37B /* KresvelWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 65A38A6B3088E49100E0B37B /* KresvelWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		65A38B4C308969B000E0B37B /* KresvelWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 65A38B42308969AD00E0B37B /* KresvelWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		65A38A793088E49300E0B37B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 656B32353088047000B8F07B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 65A38A6A3088E49100E0B37B;
+			remoteInfo = KresvelWidgetExtension;
+		};
+		65A38B4A308969B000E0B37B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 656B32353088047000B8F07B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 65A38B41308969AD00E0B37B;
+			remoteInfo = "KresvelWatch Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		65A38A803088E49300E0B37B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				65A38A7B3088E49300E0B37B /* KresvelWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+		65A38B50308969B000E0B37B /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolder = Product;
+			files = (
+				65A38B4C308969B000E0B37B /* KresvelWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		656B323D3088047000B8F07B /* Kresvel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kresvel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		65A38A6B3088E49100E0B37B /* KresvelWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = KresvelWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		65A38A6D3088E49100E0B37B /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		65A38A6F3088E49100E0B37B /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		65A38A823088E53800E0B37B /* KresvelWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KresvelWidgetExtension.entitlements; sourceTree = "<group>"; };
+		65A38B42308969AD00E0B37B /* KresvelWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "KresvelWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		65A38A7C3088E49300E0B37B /* Exceptions for "KresvelWidget" folder in "KresvelWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 65A38A6A3088E49100E0B37B /* KresvelWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		656B323F3088047000B8F07B /* Kresvel */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Kresvel;
+			sourceTree = "<group>";
+		};
+		65A38A713088E49100E0B37B /* KresvelWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				65A38A7C3088E49300E0B37B /* Exceptions for "KresvelWidget" folder in "KresvelWidgetExtension" target */,
+			);
+			path = KresvelWidget;
+			sourceTree = "<group>";
+		};
+		65A38B43308969AD00E0B37B /* KresvelWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "KresvelWatch Watch App";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		656B323A3088047000B8F07B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		65A38A683088E49100E0B37B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				65A38A703088E49100E0B37B /* SwiftUI.framework in Frameworks */,
+				65A38A6E3088E49100E0B37B /* WidgetKit.framework in Frameworks */,
+			);
+		};
+		65A38B3F308969AD00E0B37B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		656B32343088047000B8F07B = {
+			isa = PBXGroup;
+			children = (
+				65A38A823088E53800E0B37B /* KresvelWidgetExtension.entitlements */,
+				656B323F3088047000B8F07B /* Kresvel */,
+				65A38A713088E49100E0B37B /* KresvelWidget */,
+				65A38B43308969AD00E0B37B /* KresvelWatch Watch App */,
+				65A38A6C3088E49100E0B37B /* Frameworks */,
+				656B323E3088047000B8F07B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		656B323E3088047000B8F07B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				656B323D3088047000B8F07B /* Kresvel.app */,
+				65A38A6B3088E49100E0B37B /* KresvelWidgetExtension.appex */,
+				65A38B42308969AD00E0B37B /* KresvelWatch Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		65A38A6C3088E49100E0B37B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				65A38A6D3088E49100E0B37B /* WidgetKit.framework */,
+				65A38A6F3088E49100E0B37B /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		656B323C3088047000B8F07B /* Kresvel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 656B32483088047100B8F07B /* Build configuration list for PBXNativeTarget "Kresvel" */;
+			buildPhases = (
+				656B32393088047000B8F07B /* Sources */,
+				656B323A3088047000B8F07B /* Frameworks */,
+				656B323B3088047000B8F07B /* Resources */,
+				65A38A803088E49300E0B37B /* Embed Foundation Extensions */,
+				65A38B50308969B000E0B37B /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				65A38A7A3088E49300E0B37B /* PBXTargetDependency */,
+				65A38B4B308969B000E0B37B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				656B323F3088047000B8F07B /* Kresvel */,
+			);
+			name = Kresvel;
+			productName = Kresvel;
+			productReference = 656B323D3088047000B8F07B /* Kresvel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		65A38A6A3088E49100E0B37B /* KresvelWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65A38A7D3088E49300E0B37B /* Build configuration list for PBXNativeTarget "KresvelWidgetExtension" */;
+			buildPhases = (
+				65A38A673088E49100E0B37B /* Sources */,
+				65A38A683088E49100E0B37B /* Frameworks */,
+				65A38A693088E49100E0B37B /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				65A38A713088E49100E0B37B /* KresvelWidget */,
+			);
+			name = KresvelWidgetExtension;
+			productName = KresvelWidgetExtension;
+			productReference = 65A38A6B3088E49100E0B37B /* KresvelWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		65A38B41308969AD00E0B37B /* KresvelWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65A38B4D308969B000E0B37B /* Build configuration list for PBXNativeTarget "KresvelWatch Watch App" */;
+			buildPhases = (
+				65A38B3E308969AD00E0B37B /* Sources */,
+				65A38B3F308969AD00E0B37B /* Frameworks */,
+				65A38B40308969AD00E0B37B /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				65A38B43308969AD00E0B37B /* KresvelWatch Watch App */,
+			);
+			name = "KresvelWatch Watch App";
+			productName = "KresvelWatch Watch App";
+			productReference = 65A38B42308969AD00E0B37B /* KresvelWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		656B32353088047000B8F07B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					656B323C3088047000B8F07B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					65A38A6A3088E49100E0B37B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					65A38B41308969AD00E0B37B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 656B32383088047000B8F07B /* Build configuration list for PBXProject "Kresvel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 656B32343088047000B8F07B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 656B323E3088047000B8F07B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				656B323C3088047000B8F07B /* Kresvel */,
+				65A38A6A3088E49100E0B37B /* KresvelWidgetExtension */,
+				65A38B41308969AD00E0B37B /* KresvelWatch Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		656B323B3088047000B8F07B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		65A38A693088E49100E0B37B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		65A38B40308969AD00E0B37B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		656B32393088047000B8F07B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		65A38A673088E49100E0B37B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		65A38B3E308969AD00E0B37B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		65A38A7A3088E49300E0B37B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 65A38A6A3088E49100E0B37B /* KresvelWidgetExtension */;
+			targetProxy = 65A38A793088E49300E0B37B /* PBXContainerItemProxy */;
+		};
+		65A38B4B308969B000E0B37B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 65A38B41308969AD00E0B37B /* KresvelWatch Watch App */;
+			targetProxy = 65A38B4A308969B000E0B37B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		656B32463088047100B8F07B /* Debug configuration for PBXProject "Kresvel" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		656B32473088047100B8F07B /* Release configuration for PBXProject "Kresvel" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		656B32493088047100B8F07B /* Debug configuration for PBXNativeTarget "Kresvel" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Kresvel/Kresvel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера потрібна, щоб сфотографувати чек або відсканувати штрихкод картки.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Face ID захищає твої витрати від чужих очей.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Kresvel підключається до твого сервера в домашній мережі.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Мікрофон потрібен, щоб диктувати витрати голосом.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Розпізнавання мовлення перетворює твій голос на текст для агента.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kresvel.finance.Kresvel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		656B324A3088047100B8F07B /* Release configuration for PBXNativeTarget "Kresvel" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Kresvel/Kresvel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера потрібна, щоб сфотографувати чек або відсканувати штрихкод картки.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Face ID захищає твої витрати від чужих очей.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Kresvel підключається до твого сервера в домашній мережі.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Мікрофон потрібен, щоб диктувати витрати голосом.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Розпізнавання мовлення перетворює твій голос на текст для агента.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kresvel.finance.Kresvel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		65A38A7E3088E49300E0B37B /* Debug configuration for PBXNativeTarget "KresvelWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = KresvelWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = KresvelWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KresvelWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kresvel.finance.Kresvel.KresvelWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		65A38A7F3088E49300E0B37B /* Release configuration for PBXNativeTarget "KresvelWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = KresvelWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = KresvelWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KresvelWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kresvel.finance.Kresvel.KresvelWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		65A38B4E308969B000E0B37B /* Debug configuration for PBXNativeTarget "KresvelWatch Watch App" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KresvelWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.kresvel.finance.Kresvel;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kresvel.finance.Kresvel.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		65A38B4F308969B000E0B37B /* Release configuration for PBXNativeTarget "KresvelWatch Watch App" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UM6AZH5T2Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KresvelWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.kresvel.finance.Kresvel;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kresvel.finance.Kresvel.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		656B32383088047000B8F07B /* Build configuration list for PBXProject "Kresvel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				656B32463088047100B8F07B /* Debug configuration for PBXProject "Kresvel" */,
+				656B32473088047100B8F07B /* Release configuration for PBXProject "Kresvel" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		656B32483088047100B8F07B /* Build configuration list for PBXNativeTarget "Kresvel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				656B32493088047100B8F07B /* Debug configuration for PBXNativeTarget "Kresvel" */,
+				656B324A3088047100B8F07B /* Release configuration for PBXNativeTarget "Kresvel" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		65A38A7D3088E49300E0B37B /* Build configuration list for PBXNativeTarget "KresvelWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65A38A7E3088E49300E0B37B /* Debug configuration for PBXNativeTarget "KresvelWidgetExtension" */,
+				65A38A7F3088E49300E0B37B /* Release configuration for PBXNativeTarget "KresvelWidgetExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		65A38B4D308969B000E0B37B /* Build configuration list for PBXNativeTarget "KresvelWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65A38B4E308969B000E0B37B /* Debug configuration for PBXNativeTarget "KresvelWatch Watch App" */,
+				65A38B4F308969B000E0B37B /* Release configuration for PBXNativeTarget "KresvelWatch Watch App" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 656B32353088047000B8F07B /* Project object */;
+	validationLevel = 1;
+}
